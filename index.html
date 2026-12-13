@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RepLedger Support</title>
-<meta name="description" content="Help, answers and contact details for RepLedger, a workout logging app for iPhone and iPad.">
+<title>LiftArchive Support</title>
+<meta name="description" content="Help, answers and contact details for LiftArchive, a workout logging app for iPhone.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,7 +12,7 @@
 
   <header>
     <!-- Same mark as the app icon, drawn inline so the page needs no image files. -->
-    <svg class="mark" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="RepLedger icon">
+    <svg class="mark" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LiftArchive icon">
       <defs>
         <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0" stop-color="#4DA6FF"/>
@@ -34,7 +34,7 @@
         <rect x="678.20" y="528.80" width="122.6" height="235.20" rx="22.4"/>
       </g>
     </svg>
-    <h1>RepLedger Support</h1>
+    <h1>LiftArchive Support</h1>
     <p>Help and answers for the workout log that keeps your numbers clear.</p>
   </header>
 
@@ -42,8 +42,8 @@
   <div class="card">
     <p>Found a bug, got stuck, or want to suggest a feature? Send an email and
       I'll get back to you.</p>
-    <p><a class="email" href="mailto:supportrepledger@gmail.com?subject=RepLedger%20Support">Email Us</a></p>
-    <p class="note">It helps to include your iPhone or iPad model, your iOS
+    <p><a class="email" href="mailto:supportrepledger@gmail.com?subject=LiftArchive%20Support">supportrepledger@gmail.com</a></p>
+    <p class="note">It helps to include your iPhone model, your iOS
       version, and what you were doing when the problem happened.</p>
   </div>
 
@@ -51,12 +51,34 @@
 
   <div class="card">
     <h3>Where is my workout data stored?</h3>
-    <p>Entirely on your device. RepLedger has no account, no server and no
-      internet connection — nothing you log ever leaves your iPhone or iPad.</p>
+    <p>Entirely on your device. LiftArchive has no account, no server and no
+      internet connection — nothing you log ever leaves your iPhone.</p>
     <p class="note">Because it lives on your device, your data is included in
       your normal iCloud or computer backups, and restoring a device from a
       backup brings it with you. Deleting the app deletes the data, and there
       is currently no in-app sync between devices.</p>
+  </div>
+
+  <div class="card">
+    <h3>Can I get my data out, or bring it in from another app?</h3>
+    <p>Yes, both — <strong>Settings &rarr; Export Workouts</strong> writes every
+      completed workout to a CSV file you can keep, open in a spreadsheet or
+      move to another app. <strong>Import Workouts</strong> reads that same
+      format back in.</p>
+    <p>There is one format, described in full under
+      <strong>Settings &rarr; CSV Format</strong>: one row per set, with fixed
+      units (kilograms, seconds, metres) so a file never means two different
+      things. To bring in data from another tracker, convert it to those
+      columns first.</p>
+    <p class="note">Importing adds to your archive and never changes or removes
+      what is already there. Exercises it doesn't recognise are added as custom
+      ones, and a file with a bad row is rejected whole rather than imported
+      halfway.</p>
+    <p class="note">Before anything is written, LiftArchive checks the file
+      against what you already have and lists any workout that is already
+      there, with the lines it came from. You can then import only what is new
+      &mdash; which is the default &mdash; so re-importing a file you exported
+      picks up the additions instead of doubling your archive.</p>
   </div>
 
   <div class="card">
@@ -112,14 +134,14 @@
 
   <h2>Privacy</h2>
   <div class="card">
-    <p>RepLedger collects nothing. There's no analytics, no tracking and no
+    <p>LiftArchive collects nothing. There's no analytics, no tracking and no
       third-party services, because the app has no networking at all.</p>
     <p><a href="privacy.html">Read the full privacy policy →</a></p>
   </div>
 
   <footer>
-    <p>RepLedger · <a href="privacy.html">Privacy Policy</a></p>
-    <p>Last updated 15 November 2026</p>
+    <p>LiftArchive · <a href="privacy.html">Privacy Policy</a></p>
+    <p>Last updated 21 November 2026</p>
   </footer>
 
 </div>
